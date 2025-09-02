@@ -1,1 +1,1 @@
-THIS README file is for the SEED python development session in the second month of my 2-month internship.
+## THIS README file is for the SEED python development session in the second month of my 2-month internship.
